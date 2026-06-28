@@ -1,0 +1,16 @@
+.board {
+  display: grid;
+
+  grid-template-columns: repeat(14, 55px);
+
+  gap: 7px;
+
+  padding: 20px;
+
+  border-radius: 18px;
+
+  background: linear-gradient(135deg, #6b4423, #4b2d17);
+
+  box-shadow: inset 0 0 20px rgba(255, 255, 255, 0.1),
+    0 15px 30px rgba(0, 0, 0, 0.5);
+}
